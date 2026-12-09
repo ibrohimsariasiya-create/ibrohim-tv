@@ -1,0 +1,17 @@
+{
+  "name": "ibrohim-tv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IBROHIM TV for Android TV, Android TV boxes and Android phones",
+  "scripts": {
+    "android:sync": "cap sync android",
+    "android:debug": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

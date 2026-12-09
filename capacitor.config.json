@@ -1,0 +1,8 @@
+{
+  "appId": "com.ibrohim.tv",
+  "appName": "IBROHIM TV",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
